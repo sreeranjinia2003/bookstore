@@ -5,8 +5,8 @@ import SideBar from '../components/SideBar';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faPen } from '@fortawesome/free-solid-svg-icons';
 import { toast } from 'react-toastify';
-import axiosInstance from '../../API/axiosInstances';
-import { userUpdateAPI } from '../../API/allApi';
+import axiosInstance from '../../api/axiosInstances';
+import { userUpdateAPI } from '../../api/allApi';
 
 function Settings() {
 

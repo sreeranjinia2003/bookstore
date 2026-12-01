@@ -3,7 +3,7 @@ import { faBook, faGear, faHome } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import React, { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import axiosInstance from '../../API/axiosInstances'
+import axiosInstance from '../../api/axiosInstances'
 
 function SideBar() {
   const [name, setName] = useState("")

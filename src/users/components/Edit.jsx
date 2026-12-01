@@ -5,7 +5,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import React, { useEffect, useState } from 'react'
 import axiosInstance from '../../api/axiosInstances'
 import { toast } from 'react-toastify'
-import { userUpdateAPI } from '../../API/allApi'
+import { userUpdateAPI } from '../../api/allApi'
 import { useNavigate } from 'react-router-dom'
 
 
