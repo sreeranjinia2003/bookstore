@@ -7,7 +7,7 @@ import { useEffect } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 
 
-import axiosInstance from "../../api/axiosInstances";
+import axiosInstance from "../../API/axiosInstances";
 import { routerContext } from '../../contextAPI/RouterGuardContext'
 
 

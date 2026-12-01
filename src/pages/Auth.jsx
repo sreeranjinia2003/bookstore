@@ -5,7 +5,7 @@ import React, { useContext, useState } from 'react'
 import { Link, Navigate, useNavigate } from 'react-router-dom'
 import { useFormik } from 'formik'
 import * as  Yup from 'yup'
-import { registerAPI, loginAPI, GoogleLoginAPI } from '../api/allApi'
+import { registerAPI, loginAPI, GoogleLoginAPI } from '../API/allApi'
 import { toast } from 'react-toastify'
 import { GoogleLogin } from '@react-oauth/google';
 import { jwtDecode } from "jwt-decode";

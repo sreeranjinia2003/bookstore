@@ -5,9 +5,9 @@ import { faBackward, faEye, faXmark } from '@fortawesome/free-solid-svg-icons'
 import { Link, useParams } from 'react-router-dom'
 import { faCamera } from '@fortawesome/free-regular-svg-icons'
 import Footer from '../components/Footer'
-import { PaymentAPI, viewBookAPI } from '../api/allApi'
+import { PaymentAPI, viewBookAPI } from '../API/allApi'
 import { useEffect } from 'react'
-import axiosInstance from '../api/axiosInstances'
+import axiosInstance from '../API/axiosInstances'
 
 
 

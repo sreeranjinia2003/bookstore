@@ -2,10 +2,10 @@ import React, { useEffect, useState } from 'react'
 
 
 import { Link } from 'react-router-dom'
-import { adminBookAPI, alluserAPI, editBookStatusAPI } from '../../api/allApi'
+import { adminBookAPI, alluserAPI, editBookStatusAPI } from '../../API/allApi'
 import AdminHeader from '../components/AdminHeader'
 import SideBar from '../components/SideBar'
-import axiosInstance from '../../api/axiosInstances'
+import axiosInstance from '../../API/axiosInstances'
 
 
 

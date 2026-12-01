@@ -9,9 +9,9 @@ import Edit from './components/Edit'
 import { toast } from 'react-toastify'
 import UserHeader from './components/UserHeader'
 import Footer from '../components/Footer'
-import { addBookAPI, getAbstractAPI, userBookAPI, userBoughtBookAPI } from '../api/allApi';
+import { addBookAPI, getAbstractAPI, userBookAPI, userBoughtBookAPI } from '../API/allApi';
 import useDebounce from '../hooks/useDebounce'
-import axiosInstance from "../api/axiosInstances";
+import axiosInstance from "../API/axiosInstances";
 
 
 

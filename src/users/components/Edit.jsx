@@ -3,9 +3,9 @@ import { faXmark } from '@fortawesome/free-solid-svg-icons'
 import { faPen } from '@fortawesome/free-solid-svg-icons/faPen'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import React, { useEffect, useState } from 'react'
-import axiosInstance from '../../api/axiosInstances'
+import axiosInstance from '../../API/axiosInstances'
 import { toast } from 'react-toastify'
-import { userUpdateAPI } from '../../api/allApi'
+import { userUpdateAPI } from '../../API/allApi'
 import { useNavigate } from 'react-router-dom'
 
 
