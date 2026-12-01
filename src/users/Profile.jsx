@@ -10,7 +10,7 @@ import { toast } from 'react-toastify'
 import UserHeader from './components/UserHeader'
 import Footer from '../components/Footer'
 import { addBookAPI, getAbstractAPI, userBookAPI, userBoughtBookAPI } from '../api/allApi';
-import useDebounce from '../hooks/useDebounce'
+import UseDebounce from '../hooks/UseDebounce'
 import axiosInstance from '../api/axiosInstances'
 
 
@@ -29,7 +29,7 @@ function Profile() {
   const [bookDetails, setBookDetails] = useState({
     title: "", author: "", pages: "", imgUrl: "", price: "", discountPrice: "", abstract: "", publisher: "", isbn: "", language: "", category: "", uploadImages: []
   })
-  const debouncedtitlesearch = useDebounce(bookDetails.title, 500)
+  const debouncedtitlesearch = UseDebounce(bookDetails.title, 500)
   //console.log(bookDetails);
   useEffect(() => {
     if (debouncedtitlesearch) {

@@ -1,4 +1,4 @@
-import axiosInstance from "./axiosInstances";
+import axiosInstance from "../axiosInstances";
 
 
 
